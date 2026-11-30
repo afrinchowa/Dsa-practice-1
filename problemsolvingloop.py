@@ -19,3 +19,15 @@ for i in range(1,51):
     if i%3==0:
         sum+=i
 print(sum)
+
+# write a program to create a billing system for a shop
+total = 0
+while True:
+    item_price = input("Enter the price of the item (or type 'done' to finish): ")
+    if item_price.lower() == 'done':
+        break
+    try:
+        total += float(item_price)
+    except ValueError:
+        print("Please enter a valid number.")
+print(f"Total bill: ${total:.2f}")
