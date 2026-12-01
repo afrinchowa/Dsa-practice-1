@@ -31,3 +31,14 @@ while True:
     except ValueError:
         print("Please enter a valid number.")
 print(f"Total bill: ${total:.2f}")
+
+# write a program to check how many times alphabet "o" appears in a given string
+input_string = input("Enter a string: ")
+count = 0
+for char in input_string:
+    if char.lower() == 'o':
+        count += 1
+print(f"The letter 'o' appears {count} times in the given string.")
+
+    # 
+    
