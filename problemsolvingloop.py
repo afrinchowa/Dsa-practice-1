@@ -40,5 +40,10 @@ for char in input_string:
         count += 1
 print(f"The letter 'o' appears {count} times in the given string.")
 
-    # 
-    
+    # write a program to convert the following string into a list
+input_string = "apple, banana, cherry, date"
+fruits = input_string.split(", ")
+print(fruits)
+
+# write a program to find the factorial of a given number
+num = int(input("Enter a number to find its factorial: "))
